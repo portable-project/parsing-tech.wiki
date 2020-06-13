@@ -48,3 +48,13 @@ Options for analyze:
 3. recognize based on last result 
 
 `marpaParser.CheckUpdatedString("bbc");`
+
+### Special symbols
+
+* To indicate start symbol of the grammar
+
+`grammar.SetStartSym("S");`
+
+* To indicate null string symbol
+
+`grammar.SetNullStringSymbol("e");`
