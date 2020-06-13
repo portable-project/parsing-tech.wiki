@@ -1,5 +1,3 @@
-# API
-
 below the description of a current api state ( last updated June 2020 )
 
 ## To use this library for parsing you need:
